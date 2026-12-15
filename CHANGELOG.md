@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.2.2](https://github.com/yteraoka/ribapuro/compare/v0.2.1...v0.2.2) - 2026-12-15
+
+- Update Songmu/tagpr action to v1.21.4 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/77
+- Update golang Docker tag to v1.27.3 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/79
+- Update Songmu/tagpr action to v1.22.0 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/80
+- Update dependency golang to v1.27.4 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/81
+- Update golang Docker tag to v1.27.4 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/82
+- Update actions/setup-go action to v7.1.0 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/83
+- Update actions/create-github-app-token action to v3.4.0 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/84
+- Update dependency golang to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/85
+
 ## [v0.2.1](https://github.com/yteraoka/ribapuro/compare/v0.2.0...v0.2.1) - 2026-10-27
 
 - Update Songmu/tagpr action to v1.20.4 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/66
