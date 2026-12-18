@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.2.3](https://github.com/yteraoka/ribapuro/compare/v0.2.2...v0.2.3) - 2026-12-18
+
+- Enable GitHub Actions workflow lockfile by @yteraoka in https://github.com/yteraoka/ribapuro/pull/86
+- Update golang Docker tag to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/88
+
 ## [v0.2.2](https://github.com/yteraoka/ribapuro/compare/v0.2.1...v0.2.2) - 2026-12-15
 
 - Update Songmu/tagpr action to v1.21.4 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/77
