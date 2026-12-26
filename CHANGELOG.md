@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.2.4](https://github.com/yteraoka/ribapuro/compare/v0.2.3...v0.2.4) - 2026-12-26
+
+- Update Songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/89
+- Update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/yteraoka/ribapuro/pull/90
+
 ## [v0.2.3](https://github.com/yteraoka/ribapuro/compare/v0.2.2...v0.2.3) - 2026-12-18
 
 - Enable GitHub Actions workflow lockfile by @yteraoka in https://github.com/yteraoka/ribapuro/pull/86
